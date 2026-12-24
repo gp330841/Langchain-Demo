@@ -1,0 +1,9 @@
+server:
+  port: ${SERVER_PORT:8082}
+
+demo:
+  openai:
+    api-key: ${OPENAI_API_KEY:}
+    model-name: ${OPENAI_MODEL:gpt-4o-mini}
+  github:
+    api-token: ${GITHUB_API_TOKEN:}

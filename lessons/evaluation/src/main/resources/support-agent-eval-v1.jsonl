@@ -1,0 +1,5 @@
+{"inputs":{"question":"How long after purchase can a customer request a refund?"},"outputs":{"required_phrase":"30 calendar days"}}
+{"inputs":{"question":"Where does an approved refund go?"},"outputs":{"required_phrase":"original payment method"}}
+{"inputs":{"question":"Does cancelling a subscription automatically refund the last payment?"},"outputs":{"required_phrase":"does not automatically refund"}}
+{"inputs":{"question":"What is the standard support response target?"},"outputs":{"required_phrase":"two business days"}}
+{"inputs":{"question":"How quickly are critical multi-customer outages acknowledged?"},"outputs":{"required_phrase":"30 minutes"}}
