@@ -1,0 +1,10 @@
+target/
+**/target/
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
