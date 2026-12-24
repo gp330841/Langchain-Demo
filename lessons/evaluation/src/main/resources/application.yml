@@ -1,0 +1,10 @@
+server:
+  port: ${SERVER_PORT:8083}
+
+demo:
+  openai:
+    api-key: ${OPENAI_API_KEY:}
+    model-name: ${OPENAI_MODEL:gpt-4o-mini}
+  langsmith:
+    api-key: ${LANGSMITH_API_KEY:}
+    dataset: ${LANGSMITH_DATASET:support-agent-eval-v1}
